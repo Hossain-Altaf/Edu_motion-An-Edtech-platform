@@ -17,20 +17,20 @@ Built from the project brief as the **Phase 1 MVP**: a complete enroll-to-comple
 
 > Add your own images to `docs/screenshots/` using the file names below, and they will show up here.
 
-| Home | Explore courses |
-|---|---|
+| Home |
+|---|
 | ![Home](docs/home.png) |
 
-| Course details | Courses |
-|---|---|
+| Course details |
+|---|
 | ![Course details](docs/course.png) |
 
-| Login | Login Dashboard|
-|---|---|
+| Login |
+|---|
 | ![Quiz](docs/login.png) |
 
-| SignUp | Signup dashboard |
-|---|---|
+| SignUp |
+|---|
 | ![Instructor dashboard](docs/signup.png) | 
 <!-- | Admin dashboard |
 |---|
