@@ -145,7 +145,7 @@ In development Vite proxies `/api` to `http://localhost:5000`, so no frontend en
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | admin@edtech.test | admin123 |
+
 | Instructor | instructor@edtech.test | teacher123 |
 | Student | student@edtech.test | student123 |
 
