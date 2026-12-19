@@ -6,6 +6,8 @@ Built from the project brief as the **Phase 1 MVP**: a complete enroll-to-comple
 **Stack:** MongoDB · Express.js · React (Vite) · Node.js
 
 **Live demo:** https://edumotion-frontend.onrender.com/
+
+
 **Video demo:** https://drive.google.com/file/d/1hNPkwE9DCFiEB1BfYE7pBsGjVVjjgNZp/view?usp=sharing
 
 
@@ -17,19 +19,19 @@ Built from the project brief as the **Phase 1 MVP**: a complete enroll-to-comple
 
 | Home | Explore courses |
 |---|---|
-| ![Home](docs/screenshots/home.png) | ![Explore](docs/screenshots/explore.png) |
+| ![Home](docs/home.png) | ![Explore](docs/screenshots/explore.png) |
 
 | Course details | Courses |
 |---|---|
-| ![Course details](docs/screenshots/course.png) | ![Course player](docs/screenshots/course-player.png) |
+| ![Course details](docs/course.png) | ![Course player](docs/screenshots/course-player.png) |
 
 | Login | Login Dashboard|
 |---|---|
-| ![Quiz](docs/screenshots/login.png) | ![Student dashboard](docs/screenshots/student-dashboard.png) |
+| ![Quiz](docs/login.png) | ![Student dashboard](docs/screenshots/student-dashboard.png) |
 
 | SignUp | Signup dashboard |
 |---|---|
-| ![Instructor dashboard](docs/screenshots/signup.png) | ![Curriculum builder](docs/screenshots/curriculum-builder.png) |
+| ![Instructor dashboard](docs/signup.png) | ![Curriculum builder](docs/screenshots/curriculum-builder.png) |
 
 <!-- | Admin dashboard |
 |---|
