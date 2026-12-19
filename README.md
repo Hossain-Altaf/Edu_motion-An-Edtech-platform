@@ -19,20 +19,19 @@ Built from the project brief as the **Phase 1 MVP**: a complete enroll-to-comple
 
 | Home | Explore courses |
 |---|---|
-| ![Home](docs/home.png) | ![Explore](docs/screenshots/explore.png) |
+| ![Home](docs/home.png) |
 
 | Course details | Courses |
 |---|---|
-| ![Course details](docs/course.png) | ![Course player](docs/screenshots/course-player.png) |
+| ![Course details](docs/course.png) |
 
 | Login | Login Dashboard|
 |---|---|
-| ![Quiz](docs/login.png) | ![Student dashboard](docs/screenshots/student-dashboard.png) |
+| ![Quiz](docs/login.png) |
 
 | SignUp | Signup dashboard |
 |---|---|
-| ![Instructor dashboard](docs/signup.png) | ![Curriculum builder](docs/screenshots/curriculum-builder.png) |
-
+| ![Instructor dashboard](docs/signup.png) | 
 <!-- | Admin dashboard |
 |---|
 | ![Admin dashboard](docs/screenshots/admin-dashboard.png) | -->
